@@ -38,7 +38,7 @@ Durante os testes tive dificuldade com as variáveis e, para resolver o problema
 ### Evidências
 
 
-![Environment](prints/08-environment-criado.png)
+
 
 ![Variáveis](Prints/variaveis.png)
 
@@ -65,7 +65,7 @@ URL com variável:
 |---|---|
 | apikey | XXXXX |
 | Content-Type | application/json |
-| Authorization | Não enviado no teste com Publishable key |
+| Authorization | NOaut |
 
 O header `apikey` permite acessar a API e o `Content-Type` informa que os dados estão em formato JSON.
 

@@ -19,21 +19,6 @@ Criei um projeto no Supabase e utilizei a autenticação por e-mail e senha. No 
 
 O objetivo dessa configuração foi ter um ambiente de autenticação para verificar quando o acesso deve ser permitido ou bloqueado.
 
-Por segurança, os valores de credenciais e tokens não foram incluídos neste README.
-
-### Evidências
-
-![Projeto criado](prints/01-projeto-criado.png)
-
-![Painel do Supabase](prints/02-painel-supabase.png)
-
-![Autenticação por e-mail](prints/03-autenticacao-email.png)
-
-![Usuário criado](prints/04-usuario-criado.png)
-
-![Credenciais da API](prints/05-credenciais-api.png)
-
-![Identificação do aluno](prints/06-identificacao-aluno.png)
 
 ## Configuração do Postman
 

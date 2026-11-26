@@ -37,13 +37,11 @@ Durante os testes tive dificuldade com as variáveis e, para resolver o problema
 
 ### Evidências
 
-![Workspace](prints/07-workspace-criado.png)
 
 ![Environment](prints/08-environment-criado.png)
 
-![Variáveis](prints/09-variaveis-configuradas.png)
+![Variáveis](Prints/variaveis.png)
 
-![Collection](prints/10-collection-criada.png)
 
 ## Configuração das Requisições
 
@@ -73,6 +71,8 @@ O header `apikey` permite acessar a API e o `Content-Type` informa que os dados 
 
 Na configuração que funcionou, utilizei a Publishable key do Supabase no header `apikey` e deixei a aba Authorization como No Auth. Essa chave não é um JWT. O token de acesso do usuário é retornado depois do login. Caso seja necessário demonstrar o header Authorization exigido na atividade, a chave pública Legacy anon (JWT) permite testar a configuração `Authorization: Bearer {{api_key}}`, utilizando a chave anon também no header `apikey`. Essa configuração adicional não faz parte dos resultados registrados abaixo enquanto não for executada.
 
+![Headers](Prints/headers.png)
+
 ### Exemplo do Body JSON
 
 ```json
@@ -95,11 +95,8 @@ A finalidade da requisição é verificar se o e-mail e a senha informados são 
 
 ### Evidências
 
-![Headers](prints/11-headers-configurados.png)
 
-![Endpoint](prints/12-endpoint-configurado.png)
-
-![Body JSON](prints/13-body-json.png)
+![Body JSON](Prints/bodyjson.png)
 
 ## Execução dos Testes
 
@@ -121,7 +118,7 @@ Utilizei os dados do usuário cadastrado no Supabase. Após corrigir a configura
 
 Resultado: sucesso no login. O campo `access_token` deve ser conferido na evidência do teste, mantendo seu valor oculto.
 
-![Login válido](prints/14-teste-login-valido.png)
+![Login válido](Prints/teste01.png)
 
 ### CT02 - Senha incorreta
 
@@ -137,7 +134,7 @@ Resposta obtida:
 }
 ```
 
-![Senha incorreta](prints/15-teste-senha-incorreta.png)
+![Senha incorreta](Prints/02senhaincorreta.png)
 
 ### CT03 - Usuário inexistente
 
@@ -153,7 +150,7 @@ Resposta obtida:
 }
 ```
 
-![Usuário inexistente](prints/16-teste-usuario-inexistente.png)
+![Usuário inexistente](Prints/03usuarioincorreto .png)
 
 ### CT04 - Campos vazios
 
@@ -176,7 +173,7 @@ Resposta obtida:
 }
 ```
 
-![Campos vazios](prints/17-teste-campos-vazios.png)
+![Campos vazios](Prints/04camposvazios.png)
 
 ### CT05 - Credenciais inválidas
 
@@ -192,7 +189,7 @@ Resposta obtida:
 }
 ```
 
-![Credenciais inválidas](prints/18-teste-credenciais-invalidas.png)
+![Credenciais inválidas](Prints/05credenciasinvalidas.png)
 
 ## Registro dos Testes
 
@@ -202,9 +199,9 @@ Essa documentação ajuda a organizar os testes e facilita a comparação entre 
 
 Durante a configuração encontrei dois problemas: a ausência da chave da API na requisição e um erro na formatação do JSON. Após corrigir esses problemas, os cinco cenários tiveram o comportamento esperado conforme os resultados registrados.
 
-[Acessar planilha de testes](planilha/testes_autenticacao.xlsx)
+[Acessar planilha de testes](testes_autenticacao.xlsx)
 
-![Planilha preenchida](prints/19-planilha-preenchida.png)
+![Planilha preenchida](Prints/printplanilha.png)
 
 ## Resultados Obtidos
 
@@ -221,13 +218,6 @@ O erro 400 nos cenários inválidos era esperado. Por isso, esses testes foram c
 
 Durante a configuração, também recebi o erro 401 com a mensagem `No API key found in request`. Depois de ajustar o header `apikey`, recebi o erro 400 `bad_json`, causado por uma aspa a mais no Body. Corrigi o JSON e consegui realizar o login.
 
-### Arquivos do Postman
-
-[Collection](postman/Testes_Autenticacao.postman_collection.json)
-
-[Environment](postman/Supabase.postman_environment.json)
-
-![Postman organizado](prints/20-postman-organizado.png)
 
 ## Conclusão
 
